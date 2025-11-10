@@ -1,0 +1,20 @@
+
+.dashboard-layout {
+    display: flex;
+    height: 100vh;
+   
+  }
+  
+  .main-content {
+    margin-left: 220px; /* same width as sidebar */
+    padding: 2rem;
+    flex: 1;
+    overflow-y: auto;
+    /* background-image: url('../assets/pexels-mikebirdy-112460.jpg'); */
+    background-size: cover; /* Scales image to cover container */
+    background-position: center; /* Centers image */
+    background-repeat: no-repeat;
+  
+  
+  }
+  
